@@ -207,9 +207,10 @@ table.sm{font-size:25px} table.sm td{padding:14px 22px} table.sm th{padding:14px
 
 /* ── 퀴즈 · 정리 ── */
 .qz{display:flex;flex-direction:column;gap:22px;width:100%}
-.qi{display:grid;grid-template-columns:90px 1fr 240px;align-items:center;gap:24px;background:var(--bg2);border:1.5px solid var(--line);border-radius:16px;padding:26px 34px;text-align:left}
+.qi{display:grid;grid-template-columns:90px 1fr 330px;align-items:center;gap:24px;background:var(--bg2);border:1.5px solid var(--line);border-radius:16px;padding:26px 34px;text-align:left}
 .qi .n{font-family:var(--mono);font-size:30px;color:var(--amber);font-weight:700}
 .qi p{font-size:31px;line-height:1.45;color:var(--tx)}
+.qi .blank{font-size:31px;line-height:1.35;white-space:nowrap}
 .recap{list-style:none;counter-reset:r;text-align:left}
 .recap li{counter-increment:r;font-size:40px;line-height:1.65;padding:16px 0 16px 82px;position:relative;color:var(--tx)}
 .recap li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:22px;font-family:var(--mono);font-size:26px;
